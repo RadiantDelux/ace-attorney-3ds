@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ace Attorney 3DS en español</title>
+<meta name="description" content="Traducción de Phoenix Wright: Ace Attorney Trilogy para Nintendo 3DS, con español de España y español latino.">
+<meta property="og:title" content="Ace Attorney Trilogy en español para Nintendo 3DS">
+<meta property="og:description" content="Español de España y español latino, con textos, gráficos y voces. Sale el 1 de enero de 2027.">
+<meta property="og:url" content="https://radiantdelux.github.io/ace-attorney-3ds/">
+<meta property="og:image" content="https://radiantdelux.github.io/ace-attorney-3ds/img/espana.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icono.png">
+<link rel="preload" href="img/c059-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header id="inicio">
+  <nav class="menu" aria-label="Secciones">
+    <a class="marca" href="#inicio"><img src="img/logo.webp" width="539" height="260" alt="Phoenix Wright: Ace Attorney Trilogy"></a>
+    <a href="#versiones">Versiones</a><a href="#descarga">Descarga</a><a href="#comentarios">Comentarios</a><a href="#errores">Errores</a>
+  </nav>
+  <div class="fondo"><div style="background-image:url(img/f-sala.webp)"><img class="ed" src="img/e-edge.webp" alt="Miles Edgeworth"><img class="ph" src="img/e-phoenix.webp" alt="Phoenix Wright señalando"></div></div>
+  <div class="frente"><h1>Ace Attorney Trilogy en español para Nintendo 3DS</h1><div class="reloj" id="cuenta" role="timer" aria-label="Tiempo que falta para la salida">
+      <div class="pal" id="cd"><div class="carta"><b class="a">–</b><b class="z">–</b></div><span>días</span></div><div class="pal" id="ch"><div class="carta"><b class="a">–</b><b class="z">–</b></div><span>horas</span></div><div class="pal" id="cm"><div class="carta"><b class="a">–</b><b class="z">–</b></div><span>minutos</span></div><div class="pal" id="cs"><div class="carta"><b class="a">–</b><b class="z">–</b></div><span>segundos</span></div>
+    </div> <p id="cuando"></p>
+    <div class="salida" id="salida" hidden><a class="boton" id="irdescarga" href="#descarga">Descargar</a><figure class="qr"><img src="img/qr.svg" width="150" height="150" alt="Código QR para instalar el Actualizador en la 3DS"><figcaption><strong>Parcheador y actualizador para 3DS</strong>En FBI: Remote Install &gt; Scan QR Code</figcaption></figure></div>
+  </div>
+</header>
+
+<main>
+<section id="versiones" class="oscuro con izq"><div class="fondo"><div style="background-image:url(img/f-lobby.webp)"><div class="zona"><img class="pj mia" src="img/e-mia.webp" alt="Mia Fey"></div></div></div><div class="ancho">
+  <div class="t"><h2>Dos versiones en el mismo juego</h2></div><div class="hoja">
+  <div class="par">
+    <figure><img src="img/espana.webp" width="800" height="480" alt="La entrada del circo con el rótulo Gran Circo Berry" loading="lazy"><figcaption><strong>Español de España</strong>El texto y las voces de la edición de Nintendo DS.</figcaption></figure>
+    <figure><img src="img/latino.webp" width="800" height="480" alt="La misma entrada con el rótulo Circo Loso" loading="lazy"><figcaption><strong>Español latino</strong>El texto y las voces de la edición actual, la de Steam.</figcaption></figure>
+  </div>
+  <p>El juego arranca en Latino. Con el botón «España» o «Latino» del menú de título cambian los textos, los gráficos y las voces.</p>
+</div></div></section>
+
+<section id="descarga" class="claro con der"><div class="fondo"><div style="background-image:url(img/f-despacho.webp)"><div class="zona"><img class="pj maya" src="img/e-maya.webp" alt="Maya Fey"></div></div></div><div class="ancho">
+  <div class="t"><h2>Descarga</h2></div><div class="hoja">
+  <p id="estado">La descarga se abrirá aquí el día de la salida.</p>
+  <div id="botones" class="botones" hidden></div>
+  <div class="guia">
+    <input type="radio" name="via" id="vpc" checked><label for="vpc">Con un PC</label>
+    <input type="radio" name="via" id="vco"><label for="vco">Solo con la consola</label>
+    <article class="pc">
+      <img class="prueba" src="img/p-papeles.webp" alt=""><h3>Con un PC</h3>
+      <ol>
+        <li>Abre el parcheador en Windows o Linux y elige tu copia del juego, en .CIA o .3DS.</li>
+        <li>Guarda el juego en español.</li>
+        <li>Instala el .CIA en la consola con FBI. También puedes abrir el .3DS en Azahar.</li>
+      </ol>
+      <p>Instala también Actualizador.cia: busca las correcciones desde la propia consola.</p>
+    </article>
+    <article class="co">
+      <img class="prueba" src="img/p-movil.webp" alt=""><h3>Solo con la consola</h3>
+      <ol>
+        <li>Ten instalado el juego original.</li>
+        <li>Instala Actualizador.cia con FBI.</li>
+        <li>Ábrelo y pulsa «Instalar la traducción».</li>
+      </ol>
+      <figure class="qr" id="qr2" hidden><img src="img/qr.svg" width="150" height="150" alt="Código QR para instalar el Actualizador en la 3DS"><figcaption>En FBI: Remote Install &gt; Scan QR Code</figcaption></figure>
+      <p>Necesita Luma3DS con «Enable game patching» activado: se ve al encender con SELECT pulsado.</p>
+    </article>
+  </div>
+  <div class="ayuda">
+    <div>
+      <h3>Antes de empezar</h3>
+      <ul>
+        <li>Hace falta tu propia copia del juego, <strong>americana o europea</strong>, sin modificar y descifrada si vas a usar el PC. El parche no incluye el juego.</li>
+        <li>Guarda una copia de tu partida con Checkpoint o JKSM: instalar encima podría borrarla.</li>
+      </ul>
+    </div>
+    <div>
+      <details><summary>Ya tenía una partida en inglés</summary><p>Pulsa «Pasar partida en inglés» en el Actualizador antes de cargarla.</p></details>
+      <details><summary>Mi copia está cifrada</summary><p>En la consola, con GodMode9: pulsa A sobre el archivo, entra en «CIA image options» o «NCSD image options», elige «Decrypt file» y usa el archivo que aparece en <code>0:/gm9/out</code>.</p></details>
+      <details><summary>Windows muestra un aviso azul</summary><p>Sale porque el programa no está firmado. Pulsa «Más información» y «Ejecutar de todas formas».</p></details>
+      <details><summary>Qué frases reconoce el micrófono</summary><p>España: «¡Protesto!», «¡Un momento!» y «¡Toma ya!».<br>Latino: «¡Objeción!», «¡Un momento!» y «¡Toma eso!».</p></details>
+    </div>
+  </div>
+  <div id="novedades" hidden><h3>Cambios</h3><div id="lista"></div></div>
+</div></div></section>
+
+<section id="comentarios" class="oscuro "><div class="fondo"><div style="background-image:url(img/f-testigo.webp)"></div></div><div class="ancho dos">
+  <div class="lado">
+    <div class="t"><h2>Comentarios</h2></div><div class="hoja">
+    <p id="modo" class="aviso" hidden></p>
+    <form id="fcom">
+      <label for="nombre">Nombre</label><input id="nombre" name="n" maxlength="24" autocomplete="nickname" required>
+      <fieldset class="caras"><legend>Icono</legend><label><input type="radio" name="p" value="maya" checked><img src="img/c-maya.webp" alt="Maya"></label><label><input type="radio" name="p" value="edgeworth"><img src="img/c-edgeworth.webp" alt="Edgeworth"></label><label><input type="radio" name="p" value="gumshoe"><img src="img/c-gumshoe.webp" alt="Gumshoe"></label><label><input type="radio" name="p" value="mia"><img src="img/c-mia.webp" alt="Mia"></label><label><input type="radio" name="p" value="larry"><img src="img/c-larry.webp" alt="Larry"></label><label><input type="radio" name="p" value="lotta"><img src="img/c-lotta.webp" alt="Lotta"></label><label><input type="radio" name="p" value="karma"><img src="img/c-karma.webp" alt="Karma"></label><label><input type="radio" name="p" value="oldbag"><img src="img/c-oldbag.webp" alt="Oldbag"></label><label><input type="radio" name="p" value="ema"><img src="img/c-ema.webp" alt="Ema"></label><label><input type="radio" name="p" value="cody"><img src="img/c-cody.webp" alt="Cody"></label><label><input type="radio" name="p" value="lana"><img src="img/c-lana.webp" alt="Lana"></label><label><input type="radio" name="p" value="jake"><img src="img/c-jake.webp" alt="Jake"></label></fieldset><label for="texto">Comentario</label><textarea id="texto" name="t" maxlength="400" rows="3" required></textarea>
+      <div class="pie"><button class="boton">Comentar</button><span id="quedan">400</span></div>
+      <p class="resp" id="rcom" role="status"></p>
+    </form></div>
+  </div>
+  <div class="hilo">
+    <ol id="mensajes" aria-live="polite"></ol>
+    <p id="vacio">Todavía no hay comentarios.</p>
+    <button id="mas" class="plano" hidden>Ver anteriores</button>
+  </div>
+</div></section>
+
+<section id="errores" class="claro con der"><div class="fondo"><div style="background-image:url(img/f-policia.webp)"><div class="zona"><img class="pj gum" src="img/e-gumshoe.webp" alt="Dick Gumshoe"></div></div></div><div class="ancho">
+  
+    <div class="t"><h2>Reportar un error</h2></div><div class="hoja">
+    <p>Lo que escribas aquí no se publica en la página.</p>
+  <form id="ferr">
+    <div class="campos">
+      <div><label for="eid">Idioma</label><select id="eid" name="idioma"><option>España</option><option>Latino</option><option>Los dos</option></select></div>
+      <div><label for="eju">Juego</label><select id="eju" name="juego"><option>Juego 1</option><option>Juego 2</option><option>Juego 3</option><option>Menús</option><option>Parcheador</option><option>Actualizador</option></select></div>
+      <div><label for="eep">Episodio</label><select id="eep" name="episodio"><option>No aplica</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></div>
+      <div><label for="ed">Dónde juegas</label><select id="ed" name="consola"><option>3DS o 2DS</option><option>New 3DS o New 2DS</option><option>Emulador</option></select></div>
+      <div><label for="etipo">Tipo</label><select id="etipo" name="tipo"><option>Texto</option><option>Imagen</option><option>Sonido o voz</option><option>Se cierra o se queda parado</option><option>Partida guardada</option><option>Instalación</option><option>Otro</option></select></div>
+      <div><label for="ev">Versión</label><input id="ev" name="version" maxlength="12"></div>
+    </div>
+    <label for="edes">Qué pasa y en qué momento</label><textarea id="edes" name="detalle" rows="5" maxlength="1500" required></textarea>
+    <label for="econ">Contacto, si quieres respuesta (opcional)</label><input id="econ" name="contacto" maxlength="80">
+    <div class="pie"><button class="boton">Enviar reporte</button></div>
+    <p class="resp" id="rerr" role="status"></p>
+  </form>
+</div></div></section>
+</main>
+
+<footer><div class="ancho"><p>Proyecto de fans sin ánimo de lucro. No está afiliado a Capcom ni a Nintendo. Ace Attorney y sus personajes son de Capcom.</p></div></footer>
+<nav class="pulgar" aria-label="Accesos rápidos"><a href="#descarga">Descarga</a><a href="#comentarios">Comentarios</a><a href="#errores">Errores</a></nav>
+<noscript><p class="aviso">La cuenta atrás y los comentarios necesitan JavaScript.</p></noscript>
+<script src="config.js"></script>
+<script src="datos.js"></script>
+<script src="web.js"></script>
+</body>
+</html>
