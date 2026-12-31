@@ -17,7 +17,7 @@ window.CONFIG = {
   novedades: [],
 
   // Comentarios que no se enseñan en la web: el nombre largo que tienen en Firebase, entre comillas y separados por comas
-  ocultos: ['20zerzynh2sws9jnf'],
+  ocultos: ['20zerzynh2sws9jnf', '0mybekuirbqvma1s7'],
 
   // Comentarios y reportes (Firebase). Vacío = la web los enseña cerrados.
   firebase: { clave: 'AIzaSyC3u1fTDdS512oMGOJuv9PuT51MY4RDsUk', datos: 'https://ace-attorney-13724-default-rtdb.firebaseio.com' }
