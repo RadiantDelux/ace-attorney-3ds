@@ -55,7 +55,6 @@ if(B.modo==='prueba'){$('modo').hidden=false;$('modo').textContent='Modo de prue
 if(B.modo==='cerrado'){$('modo').hidden=false;$('modo').textContent=cierra($('fcom'),'Los comentarios todavía no están abiertos.');$('vacio').hidden=true;$('rerr').textContent=cierra($('ferr'),'El formulario todavía no está abierto.')}
 const guarda=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}};
 $('nombre').value=guarda('aa-nombre')||'';
-if(!C.iconosNuevos)document.querySelectorAll('.caras .nuevo').forEach(l=>l.remove());
 const caras=[...document.querySelectorAll('.caras input')].map(i=>i.value),cara=()=>$('fcom').elements.p;
 {const v=guarda('aa-icono');if(caras.includes(v))cara().value=v}
 const cuando=new Intl.DateTimeFormat('es',{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'});
