@@ -8,10 +8,13 @@ const fecha=new Intl.DateTimeFormat('es',{day:'numeric',month:'long',year:'numer
 // cuenta atrás y descargas
 const nombres={paquete:'Descargar todo (.zip)',windows:'Parcheador para Windows',linux:'Parcheador para Linux',consola:'Actualizador para la consola (.CIA)'};
 let abierto=null;
-async function publicada(u){   // ¿está ya la versión en GitHub? Si GitHub no contesta bien, se da por buena
+async function publicada(u){   // ¿está ya la versión en GitHub? Solo se da por buena sin saberlo si GitHub no contesta nada
   const m=/^https:\/\/github\.com\/([^/]+\/[^/]+)\/releases\/download\/([^/]+)\//.exec(u||'');
   if(!m||(prueba&&/[?&]listo/.test(location.search)))return true;
-  try{return(await fetch(`https://api.github.com/repos/${m[1]}/releases/tags/${m[2]}`,{cache:'no-store'})).status!==404}catch(e){return true}
+  const pide=async d=>{try{return(await fetch(d,{cache:'no-store'})).status}catch(e){return 0}};
+  let r=await pide(`https://api.github.com/repos/${m[1]}/releases/tags/${m[2]}`);
+  if(r!==200&&r!==404)r=await pide(`https://raw.githubusercontent.com/${m[1]}/main/README.md`);   // la API limita las consultas por conexión; esto no, y no existe hasta que el repositorio es público
+  return r!==404;
 }
 async function abre(){
   const D=Object.entries(C.descargas).filter(([,u])=>/^https:\/\//.test(u)),L=C.descargas,espera='La descarga aparecerá aquí en cuanto esté subida.';
