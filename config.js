@@ -1,7 +1,7 @@
 // Lo único que hay que tocar en la web.
 window.CONFIG = {
   // Hora exacta de salida. El final «-05:00» es la zona horaria.
-  salida: '2027-01-01T16:00:00-05:00',
+  salida: '2027-01-01T17:00:00-05:00',
   version: '0.5',
 
   // Enlaces de descarga. Al llegar la hora, la web espera a que la versión esté publicada en GitHub y entonces los enseña.
