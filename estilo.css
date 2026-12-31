@@ -121,6 +121,9 @@ html{scroll-padding-top:60px}
 /* los comentarios asoman bajo el contador */
 header{height:calc(100svh - 104px)}main #comentarios{padding-top:46px}
 .rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(50px,1fr));gap:6px;max-height:206px;overflow-y:auto;overscroll-behavior:contain;padding:4px;background:#efe3cb;border:2px solid #a58b6d;border-radius:4px}.caras{display:block}.caras .rejilla img{width:100%;height:auto;aspect-ratio:1}
+.hilo>.plano{margin-top:20px}
+/* en PC la lista mide lo mismo que el formulario y se desplaza por dentro; en móvil salen de 5 en 5 */
+@media(min-width:901px){.dos{align-items:stretch}.hilo{contain:size;overflow-y:auto;padding:6px 14px 30px 8px;scrollbar-width:thin;scrollbar-color:var(--cafe) #efe3cbcc;-webkit-mask:linear-gradient(#0000,#000 12px calc(100% - 26px),#0000);mask:linear-gradient(#0000,#000 12px calc(100% - 26px),#0000)}}
 @media(max-width:959px){
 .izq .t,.izq .hoja,.der .t,.der .hoja{width:auto}main .con{padding-top:max(46svh,240px)}
 main .con .zona{left:0;right:0;width:auto}main .con .zona img{--alto:min(95cqh,calc(86cqw/var(--a)));top:max(74px,6cqh)}

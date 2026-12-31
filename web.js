@@ -49,7 +49,7 @@ if(C.novedades.length){
 }
 $('ev').value=C.version;
 // comentarios y reportes
-const B=window.abreDatos(C.firebase,local),todos=new Map();let ver=30;
+const B=window.abreDatos(C.firebase,local),todos=new Map(),paso=matchMedia('(max-width:900px)').matches?5:30;let ver=paso;
 const cierra=(f,t)=>{for(const e of f.elements)e.disabled=true;return t};
 if(B.modo==='prueba'){$('modo').hidden=false;$('modo').textContent='Modo de prueba: los comentarios solo se guardan en este navegador.'}
 if(B.modo==='cerrado'){$('modo').hidden=false;$('modo').textContent=cierra($('fcom'),'Los comentarios todavía no están abiertos.');$('vacio').hidden=true;$('rerr').textContent=cierra($('ferr'),'El formulario todavía no está abierto.')}
@@ -68,7 +68,7 @@ function pinta(){
   $('vacio').hidden=L.length>0||B.modo==='cerrado';$('mas').hidden=L.length<=ver;
 }
 let cola=0;const luego=()=>{if(!cola)cola=setTimeout(()=>{cola=0;pinta()},60)};
-$('mas').onclick=()=>{ver+=30;pinta()};
+$('mas').onclick=()=>{ver+=paso;pinta()};
 B.escucha((id,c)=>{if(id===null){todos.clear();for(const k in c||{})todos.set(k,c[k])}else if(c)todos.set(id,c);else todos.delete(id);luego()},e=>{if(B.modo!=='cerrado')$('vacio').textContent=e?'Sin conexión con los comentarios. Se reintenta solo.':'Todavía no hay comentarios.'});
 $('texto').oninput=()=>{$('quedan').textContent=400-$('texto').value.length};
 async function envia(f,r,hace,ok){
@@ -78,7 +78,7 @@ async function envia(f,r,hace,ok){
 $('fcom').onsubmit=async e=>{e.preventDefault();const n=$('nombre').value.trim(),t=$('texto').value.trim();
   if(!n||!t){$('rcom').textContent='Faltan el nombre o el comentario.';return}
   if(/https?:|www\./i.test(n+t)){$('rcom').textContent='Los comentarios no admiten enlaces.';return}
-  if(await envia($('fcom'),$('rcom'),()=>B.comenta(n,t,cara().value),'Comentario publicado.')){guarda('aa-nombre',n);guarda('aa-icono',cara().value);$('texto').value='';$('quedan').textContent='400';pinta()}};
+  if(await envia($('fcom'),$('rcom'),()=>B.comenta(n,t,cara().value),'Comentario publicado.')){guarda('aa-nombre',n);guarda('aa-icono',cara().value);$('texto').value='';$('quedan').textContent='400';pinta();document.querySelector('.hilo').scrollTop=0}};
 $('ferr').onsubmit=async e=>{e.preventDefault();const o={};for(const c of $('ferr').elements)if(c.name)o[c.name]=c.value.trim();
   if(!o.detalle){$('rerr').textContent='Falta contar qué pasa.';return}
   if(await envia($('ferr'),$('rerr'),()=>B.reporta(o),'Reporte enviado. Gracias.')){$('edes').value=''}};
