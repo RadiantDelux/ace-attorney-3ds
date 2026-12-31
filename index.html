@@ -63,41 +63,57 @@
   <div class="t"><h2>Descarga</h2></div><div class="hoja">
   <p id="estado">La descarga se abrirá aquí el día de la salida.</p>
   <div id="botones" class="botones" hidden></div>
+  <div class="previo">
+    <h3>Antes de empezar</h3>
+    <ul>
+      <li>Necesitas tu propia copia del juego, <strong>americana o europea</strong>, y una consola con Luma3DS y FBI. La descarga no incluye el juego.</li>
+      <li>Elige <strong>una</strong> de las dos formas. La traducción es la misma.</li>
+    </ul>
+  </div>
   <div class="guia">
     <input type="radio" name="via" id="vpc" checked><label for="vpc">Con un PC</label>
     <input type="radio" name="via" id="vco"><label for="vco">Solo con la consola</label>
     <article class="pc">
       <img class="prueba" src="img/p-papeles.webp" alt=""><h3>Con un PC</h3>
+      <p>Para quien tiene el juego en un archivo .CIA o .3DS, descifrado y sin modificar. El resultado es el juego completo en español.</p>
       <ol>
-        <li>Abre el parcheador en Windows o Linux y elige tu copia del juego, en .CIA o .3DS.</li>
-        <li>Guarda el juego en español.</li>
-        <li>Instala el .CIA en la consola con FBI. También puedes abrir el .3DS en Azahar.</li>
+        <li>Descarga el parcheador para Windows o Linux y el Actualizador.</li>
+        <li>Abre el parcheador, pulsa «Elegir archivo» y busca tu juego.</li>
+        <li>Elige dónde guardar el juego en español. Tu archivo original no se modifica.</li>
+        <li>Copia a la tarjeta SD el .CIA nuevo y «Actualizador.cia».</li>
+        <li>Si ya tienes una partida en la consola, guarda una copia con Checkpoint o JKSM: instalar encima podría borrarla.</li>
+        <li>En la consola, abre FBI, entra en «SD», elige cada archivo y pulsa «Install CIA».</li>
       </ol>
-      <p>Instala también Actualizador.cia: busca las correcciones desde la propia consola.</p>
+      <p>Instalarlo sustituye al juego original de la misma región. Para jugar en el PC, abre el .3DS nuevo con Azahar.</p>
     </article>
     <article class="co">
       <img class="prueba" src="img/p-movil.webp" alt=""><h3>Solo con la consola</h3>
+      <p>Para quien ya tiene el juego original instalado en la 3DS. No hace falta ningún archivo del juego.</p>
       <ol>
-        <li>Ten instalado el juego original.</li>
-        <li>Instala Actualizador.cia con FBI.</li>
-        <li>Ábrelo y pulsa «Instalar la traducción».</li>
+        <li>Enciende la consola con SELECT pulsado, activa «Enable game patching» y pulsa START para guardar.</li>
+        <li>Abre FBI, entra en «Remote Install», luego en «Scan QR Code», y escanea el código de abajo: se instala el Actualizador.</li>
+        <li>Abre el Actualizador y pulsa «Instalar la traducción».</li>
+        <li>Cuando termine, abre el juego como siempre.</li>
       </ol>
-      <figure class="qr" id="qr2" hidden><img src="img/qr.svg" width="150" height="150" alt="Código QR para instalar el Actualizador en la 3DS"><figcaption>En FBI: Remote Install &gt; Scan QR Code</figcaption></figure>
-      <p>Necesita Luma3DS con «Enable game patching» activado: se ve al encender con SELECT pulsado.</p>
+      <figure class="qr" id="qr2" hidden><img src="img/qr.svg" width="150" height="150" alt="Código QR para instalar el Actualizador en la 3DS"><figcaption>Actualizador para la 3DS</figcaption></figure>
+      <p>Ni tu juego ni tu partida se modifican. «Quitar la traducción» lo deja como estaba.</p>
     </article>
   </div>
   <div class="ayuda">
     <div>
-      <h3>Antes de empezar</h3>
+      <h3>Después de instalar</h3>
       <ul>
-        <li>Hace falta tu propia copia del juego, <strong>americana o europea</strong>, sin modificar y descifrada si vas a usar el PC. El parche no incluye el juego.</li>
-        <li>Guarda una copia de tu partida con Checkpoint o JKSM: instalar encima podría borrarla.</li>
+        <li><strong>Idioma:</strong> el juego empieza en Latino. Se cambia con el botón «España» o «Latino» del menú de título.</li>
+        <li><strong>Correcciones:</strong> abre el Actualizador con wifi y pulsa «Buscar correcciones». Descarga solo lo que cambia y sirve para las dos formas de instalar.</li>
       </ul>
     </div>
     <div>
-      <details><summary>Ya tenía una partida en inglés</summary><p>Pulsa «Pasar partida en inglés» en el Actualizador antes de cargarla.</p></details>
-      <details><summary>Mi copia está cifrada</summary><p>En la consola, con GodMode9: pulsa A sobre el archivo, entra en «CIA image options» o «NCSD image options», elige «Decrypt file» y usa el archivo que aparece en <code>0:/gm9/out</code>.</p></details>
+      <h3>Dudas</h3>
+      <details><summary>Ya tenía una partida en inglés</summary><p>Antes de cargarla, abre el Actualizador y pulsa «Pasar partida en inglés». Elige España, Latino o los dos y sigues donde la dejaste.</p></details>
+      <details><summary>El parcheador dice que mi copia está cifrada</summary><p>En la consola, con GodMode9: pulsa A sobre el archivo, entra en «CIA image options» o «NCSD image options», elige «Decrypt file» y usa el archivo que aparece en <code>0:/gm9/out</code>.</p></details>
       <details><summary>Windows muestra un aviso azul</summary><p>Sale porque el programa no está firmado. Pulsa «Más información» y «Ejecutar de todas formas».</p></details>
+      <details><summary>El parcheador no se abre en Linux</summary><p>Dale permiso de ejecución en las propiedades del archivo.</p></details>
+      <details><summary>El juego sigue en inglés</summary><p>Si instalaste con el Actualizador, comprueba que «Enable game patching» está activado: se ve al encender con SELECT pulsado.</p></details>
       <details><summary>Qué frases reconoce el micrófono</summary><p>España: «¡Protesto!», «¡Un momento!» y «¡Toma ya!».<br>Latino: «¡Objeción!», «¡Un momento!» y «¡Toma eso!».</p></details>
     </div>
   </div>

@@ -7,7 +7,6 @@ window.CONFIG = {
   // Enlaces de descarga. Al llegar la hora, la web espera a que la versión esté publicada en GitHub y entonces los enseña.
   // Si cambia el enlace de «consola», hay que volver a hacer img/qr.svg con ese mismo enlace.
   descargas: {
-    paquete: 'https://github.com/RadiantDelux/ace-attorney-3ds-es/releases/download/v0.5/Ace-Attorney-3DS-es-v0.5.zip',   // zip con todo
     windows: 'https://github.com/RadiantDelux/ace-attorney-3ds-es/releases/download/v0.5/Parcheador-Windows.exe',
     linux: 'https://github.com/RadiantDelux/ace-attorney-3ds-es/releases/download/v0.5/Parcheador-Linux',
     consola: 'https://github.com/RadiantDelux/ace-attorney-3ds-es/releases/download/v0.5/Actualizador.cia'    // el del QR

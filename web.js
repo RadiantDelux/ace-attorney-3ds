@@ -6,7 +6,7 @@ const ahora=()=>Date.now()+desfase,sale=new Date(C.salida).getTime();
 const fecha=new Intl.DateTimeFormat('es',{day:'numeric',month:'long',year:'numeric'}).format(sale),hora=new Intl.DateTimeFormat('es',{hour:'numeric',minute:'2-digit'}).format(sale);
 
 // cuenta atrás y descargas
-const nombres={paquete:'Descargar todo (.zip)',windows:'Parcheador para Windows',linux:'Parcheador para Linux',consola:'Actualizador para la consola (.CIA)'};
+const nombres={windows:'Parcheador para Windows',linux:'Parcheador para Linux',consola:'Actualizador para la consola (.CIA)'};
 let abierto=null;
 async function publicada(u){   // ¿está ya la versión en GitHub? Solo se da por buena sin saberlo si GitHub no contesta nada
   const m=/^https:\/\/github\.com\/([^/]+\/[^/]+)\/releases\/download\/([^/]+)\//.exec(u||'');
@@ -21,7 +21,7 @@ async function abre(){
   $('cuenta').hidden=true;document.body.classList.add('fuera');
   if(!D.length||!await publicada(D[0][1])){$('cuando').textContent=$('estado').textContent=espera;if(D.length)setTimeout(abre,120000);return}
   $('cuando').textContent=`Versión ${C.version}, con español de España y español latino.`;$('estado').textContent=`Versión ${C.version}. Puede recibir actualizaciones.`;
-  $('irdescarga').href=L.paquete||'#descarga';$('salida').hidden=$('botones').hidden=false;
+  $('salida').hidden=$('botones').hidden=false;
   document.querySelectorAll('.qr').forEach(q=>{q.hidden=!L.consola});
   $('botones').replaceChildren(...D.map(([k,u])=>{const a=document.createElement('a');a.className='boton';a.href=u;a.textContent=nombres[k]||k;return a}));
 }
