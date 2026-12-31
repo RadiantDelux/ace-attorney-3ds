@@ -118,13 +118,16 @@ html{scroll-padding-top:60px}
 .qr{background:none;border:0;border-radius:0;overflow:visible}.qr img{width:auto;height:auto;background:#fff;border:3px solid #d5d0ca;box-shadow:0 0 0 3px var(--osc)}
 .salida .qr{display:flex;align-items:center;gap:16px;text-align:left}.salida .qr img{width:clamp(112px,17svh,168px)}.salida figcaption{padding:0;max-width:230px;font-size:16px;color:#f3e6d2}.salida figcaption strong{color:#ffd27a;font-size:19px;margin-bottom:5px}
 #qr2{display:flex;align-items:center;gap:14px;margin:0 0 14px}#qr2 img{width:128px;flex:none}#qr2 figcaption{padding:0}
+/* los comentarios asoman bajo el contador */
+header{height:calc(100svh - 104px)}main #comentarios{padding-top:46px}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(50px,1fr));gap:6px;max-height:206px;overflow-y:auto;overscroll-behavior:contain;padding:4px;background:#efe3cb;border:2px solid #a58b6d;border-radius:4px}.caras{display:block}.caras .rejilla img{width:100%;height:auto;aspect-ratio:1}
 @media(max-width:959px){
 .izq .t,.izq .hoja,.der .t,.der .hoja{width:auto}main .con{padding-top:max(46svh,240px)}
 main .con .zona{left:0;right:0;width:auto}main .con .zona img{--alto:min(95cqh,calc(86cqw/var(--a)));top:max(74px,6cqh)}
 }
 @media(max-width:900px){#comentarios .lado{position:static;margin-bottom:30px}}
 @media(max-width:700px){
-html{scroll-padding-top:0}header{height:calc(100svh - 62px);min-height:520px;padding-top:0}.frente{padding:14px 12px}.frente .reloj{gap:13px;margin-top:14px}
+html{scroll-padding-top:0}header{height:calc(100svh - 62px - 72px);min-height:500px;padding-top:0}main #comentarios{padding-top:34px}.frente{padding:14px 12px}.frente .reloj{gap:13px;margin-top:14px}
 main section{padding-inline:14px;padding-bottom:44px;min-height:0}main .con .zona img{top:5cqh}h2{margin-left:8px;padding-inline:24px}.hoja{padding:42px 14px 16px}.dos .hoja{padding-top:38px}
 #mensajes li{padding-left:96px}.cara{width:72px;height:72px}.guia .prueba{display:none}.caras img{width:48px;height:48px}
 .salida{gap:14px;align-items:center}.salida .qr{flex-direction:column;gap:8px;text-align:center}.salida .qr img{width:124px}.salida figcaption{max-width:190px;font-size:14px}.salida figcaption strong{font-size:16px}

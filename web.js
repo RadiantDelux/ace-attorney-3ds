@@ -55,11 +55,12 @@ if(B.modo==='prueba'){$('modo').hidden=false;$('modo').textContent='Modo de prue
 if(B.modo==='cerrado'){$('modo').hidden=false;$('modo').textContent=cierra($('fcom'),'Los comentarios todavía no están abiertos.');$('vacio').hidden=true;$('rerr').textContent=cierra($('ferr'),'El formulario todavía no está abierto.')}
 const guarda=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}};
 $('nombre').value=guarda('aa-nombre')||'';
-const caras=["maya", "edgeworth", "gumshoe", "mia", "larry", "lotta", "karma", "oldbag", "ema", "cody", "lana", "jake"],cara=()=>$('fcom').elements.p;
+if(!C.iconosNuevos)document.querySelectorAll('.caras .nuevo').forEach(l=>l.remove());
+const caras=[...document.querySelectorAll('.caras input')].map(i=>i.value),cara=()=>$('fcom').elements.p;
 {const v=guarda('aa-icono');if(caras.includes(v))cara().value=v}
 const cuando=new Intl.DateTimeFormat('es',{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'});
 function pinta(){
-  const L=[...todos.entries()].filter(([,c])=>c&&typeof c.t==='string').sort((a,b)=>b[1].h-a[1].h),U=$('mensajes'),yo=B.yo();
+  const L=[...todos.entries()].filter(([i,c])=>c&&typeof c.t==='string'&&!(C.ocultos||[]).includes(i)).sort((a,b)=>b[1].h-a[1].h),U=$('mensajes'),yo=B.yo();
   U.replaceChildren(...L.slice(0,ver).map(([id,c])=>{
     const l=document.createElement('li'),d=document.createElement('span'),p=document.createElement('p'),s=document.createElement('small'),t=document.createElement('time');
     const q=document.createElement('i'),f=document.createElement('img');q.textContent=c.n;d.className='de';d.append(q);f.className='cara';f.alt='';f.src=`img/c-${caras.includes(c.p)?c.p:'maya'}.webp`;p.textContent=c.t;t.dateTime=new Date(c.h).toISOString();t.textContent=cuando.format(c.h);s.append(t);

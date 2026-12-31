@@ -16,6 +16,12 @@ window.CONFIG = {
   // Cambios de cada versión, la más nueva primero: { version: '0.5.1', fecha: '10 de enero', cambios: ['…'] }
   novedades: [],
 
+  // Comentarios que no se enseñan en la web: el nombre largo que tienen en Firebase, entre comillas y separados por comas
+  ocultos: ['20zerzynh2sws9jnf'],
+
+  // Los 28 iconos nuevos. Solo se puede poner en true con las reglas nuevas ya publicadas en Firebase
+  iconosNuevos: false,
+
   // Comentarios y reportes (Firebase). Vacío = la web los enseña cerrados.
   firebase: { clave: 'AIzaSyC3u1fTDdS512oMGOJuv9PuT51MY4RDsUk', datos: 'https://ace-attorney-13724-default-rtdb.firebaseio.com' }
 };
