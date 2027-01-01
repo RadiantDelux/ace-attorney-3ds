@@ -1,152 +1,479 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ace Attorney 3DS en español</title>
-<meta name="description" content="Traducción de Phoenix Wright: Ace Attorney Trilogy para Nintendo 3DS, con español de España y español latino.">
-<meta property="og:title" content="Ace Attorney Trilogy en español para Nintendo 3DS">
-<meta property="og:description" content="Español de España y español latino, con textos, gráficos y voces. Sale el 1 de enero de 2027.">
-<meta property="og:url" content="https://radiantdelux.github.io/ace-attorney-3ds/">
-<meta property="og:image" content="https://radiantdelux.github.io/ace-attorney-3ds/img/tarjeta.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Phoenix Wright y Miles Edgeworth en la sala del tribunal">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="img/icono.png">
-<link rel="preload" href="img/c059-Bold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="estilo.css">
-</head>
-<body>
-<header id="inicio">
-  <nav class="menu" aria-label="Secciones">
-    <a class="marca" href="#inicio"><img src="img/logo.webp" width="539" height="260" alt="Phoenix Wright: Ace Attorney Trilogy"></a>
-    <a href="#comentarios">Comentarios</a><a href="#versiones">Versiones</a><a href="#descarga">Descarga</a><a href="#errores">Errores</a>
-  </nav>
-  <div class="fondo"><div style="background-image:url(img/f-sala.webp)"><img class="ed" src="img/e-edge.webp" alt="Miles Edgeworth"><img class="ph" src="img/e-phoenix.webp" alt="Phoenix Wright señalando"></div></div>
-  <div class="frente"><h1>Ace Attorney Trilogy en español para Nintendo 3DS</h1><div class="reloj" id="cuenta" role="timer" aria-label="Tiempo que falta para la salida">
-      <div class="pal" id="cd"><div class="carta"><b class="a">–</b><b class="z">–</b></div><span>días</span></div><div class="pal" id="ch"><div class="carta"><b class="a">–</b><b class="z">–</b></div><span>horas</span></div><div class="pal" id="cm"><div class="carta"><b class="a">–</b><b class="z">–</b></div><span>minutos</span></div><div class="pal" id="cs"><div class="carta"><b class="a">–</b><b class="z">–</b></div><span>segundos</span></div>
-    </div> <p id="cuando"></p>
-    <div class="salida" id="salida" hidden><a class="boton" id="irdescarga" href="#descarga">Descargar</a><figure class="qr"><img src="img/qr.svg" width="150" height="150" alt="Código QR para instalar el Actualizador en la 3DS"><figcaption><strong>Parcheador y actualizador para 3DS</strong>En FBI: Remote Install &gt; Scan QR Code</figcaption></figure></div>
-  </div>
-</header>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Ace Attorney 3DS en español</title>
+    <meta
+      name="description"
+      content="Traducción de Phoenix Wright: Ace Attorney Trilogy para Nintendo 3DS, con español de España y español latino."
+   >
+    <meta property="og:title" content="Ace Attorney Trilogy en español para Nintendo 3DS">
+    <meta
+      property="og:description"
+      content="Español de España y español latino, con textos, gráficos y voces. Sale el 1 de enero de 2027."
+   >
+    <meta property="og:url" content="https://radiantdelux.github.io/ace-attorney-3ds/">
+    <meta property="og:image" content="https://radiantdelux.github.io/ace-attorney-3ds/img/tarjeta.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Phoenix Wright y Miles Edgeworth en la sala del tribunal">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="img/icono.png">
+    <link rel="preload" href="fuentes/c059-Bold.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/estilo.css">
+  </head>
+  <body>
+    <header id="inicio">
+      <nav class="menu" aria-label="Secciones">
+        <a class="marca" href="#inicio">
+          <img src="img/logo.webp" width="539" height="260" alt="Phoenix Wright: Ace Attorney Trilogy">
+        </a>
+        <a href="#comentarios">Comentarios</a>
+        <a href="#versiones">Versiones</a>
+        <a href="#descarga">Descarga</a>
+        <a href="#errores">Errores</a>
+      </nav>
+      <div class="fondo">
+        <div style="background-image: url(img/f-sala.webp)">
+          <img class="ed" src="img/e-edge.webp" alt="Miles Edgeworth">
+          <img class="ph" src="img/e-phoenix.webp" alt="Phoenix Wright señalando">
+        </div>
+      </div>
+      <div class="frente">
+        <h1>Ace Attorney Trilogy en español para Nintendo 3DS</h1>
+        <div class="reloj" id="cuenta" role="timer" aria-label="Tiempo que falta para la salida">
+          <div class="pal" id="cd">
+            <div class="carta">
+              <b class="a">–</b>
+              <b class="z">–</b>
+            </div>
+            <span>días</span>
+          </div>
+          <div class="pal" id="ch">
+            <div class="carta">
+              <b class="a">–</b>
+              <b class="z">–</b>
+            </div>
+            <span>horas</span>
+          </div>
+          <div class="pal" id="cm">
+            <div class="carta">
+              <b class="a">–</b>
+              <b class="z">–</b>
+            </div>
+            <span>minutos</span>
+          </div>
+          <div class="pal" id="cs">
+            <div class="carta">
+              <b class="a">–</b>
+              <b class="z">–</b>
+            </div>
+            <span>segundos</span>
+          </div>
+        </div>
+        <p id="cuando"></p>
+        <div class="salida" id="salida" hidden>
+          <a class="boton" id="irdescarga" href="#descarga">Descargar</a>
+          <figure class="qr">
+            <img src="img/qr.svg" width="150" height="150" alt="Código QR para instalar el Actualizador en la 3DS">
+            <figcaption>
+              <strong>Parcheador y actualizador para 3DS</strong>
+              En FBI: Remote Install &gt; Scan QR Code
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </header>
 
-<main>
-<section id="comentarios" class="oscuro "><div class="fondo"><div style="background-image:url(img/f-testigo.webp)"></div></div><div class="ancho dos">
-  <div class="lado">
-    <div class="t"><h2>Comentarios</h2></div><div class="hoja">
-    <p id="modo" class="aviso" hidden></p>
-    <form id="fcom">
-      <label for="nombre">Nombre</label><input id="nombre" name="n" maxlength="24" autocomplete="nickname" required>
-      <fieldset class="caras"><legend>Icono</legend><div class="rejilla"><label><input type="radio" name="p" value="phoenix"><img src="img/c-phoenix.webp" width="180" height="180" alt="Phoenix" loading="lazy"></label><label><input type="radio" name="p" value="feenie"><img src="img/c-feenie.webp" width="180" height="180" alt="Phoenix de joven" loading="lazy"></label><label><input type="radio" name="p" value="maya" checked><img src="img/c-maya.webp" width="180" height="180" alt="Maya" loading="lazy"></label><label><input type="radio" name="p" value="edgeworth"><img src="img/c-edgeworth.webp" width="180" height="180" alt="Edgeworth" loading="lazy"></label><label><input type="radio" name="p" value="edgeworthb"><img src="img/c-edgeworthb.webp" width="180" height="180" alt="Miles Edgeworth" loading="lazy"></label><label><input type="radio" name="p" value="pearl"><img src="img/c-pearl.webp" width="180" height="180" alt="Pearl" loading="lazy"></label><label><input type="radio" name="p" value="franziska"><img src="img/c-franziska.webp" width="180" height="180" alt="Franziska" loading="lazy"></label><label><input type="radio" name="p" value="godot"><img src="img/c-godot.webp" width="180" height="180" alt="Godot" loading="lazy"></label><label><input type="radio" name="p" value="gumshoe"><img src="img/c-gumshoe.webp" width="180" height="180" alt="Gumshoe" loading="lazy"></label><label><input type="radio" name="p" value="gumshoeb"><img src="img/c-gumshoeb.webp" width="180" height="180" alt="Dick Gumshoe" loading="lazy"></label><label><input type="radio" name="p" value="mia"><img src="img/c-mia.webp" width="180" height="180" alt="Mia" loading="lazy"></label><label><input type="radio" name="p" value="larry"><img src="img/c-larry.webp" width="180" height="180" alt="Larry" loading="lazy"></label><label><input type="radio" name="p" value="larryb"><img src="img/c-larryb.webp" width="180" height="180" alt="Larry Butz" loading="lazy"></label><label><input type="radio" name="p" value="karma"><img src="img/c-karma.webp" width="180" height="180" alt="Karma" loading="lazy"></label><label><input type="radio" name="p" value="ema"><img src="img/c-ema.webp" width="180" height="180" alt="Ema" loading="lazy"></label><label><input type="radio" name="p" value="missile"><img src="img/c-missile.webp" width="180" height="180" alt="Missile" loading="lazy"></label><label><input type="radio" name="p" value="missileb"><img src="img/c-missileb.webp" width="180" height="180" alt="Missile enfadado" loading="lazy"></label><label><input type="radio" name="p" value="polly"><img src="img/c-polly.webp" width="180" height="180" alt="Polly" loading="lazy"></label><label><input type="radio" name="p" value="maggey"><img src="img/c-maggey.webp" width="180" height="180" alt="Maggey" loading="lazy"></label><label><input type="radio" name="p" value="maggeyb"><img src="img/c-maggeyb.webp" width="180" height="180" alt="Maggey Byrde" loading="lazy"></label><label><input type="radio" name="p" value="oldbag"><img src="img/c-oldbag.webp" width="180" height="180" alt="Oldbag" loading="lazy"></label><label><input type="radio" name="p" value="lotta"><img src="img/c-lotta.webp" width="180" height="180" alt="Lotta" loading="lazy"></label><label><input type="radio" name="p" value="payne"><img src="img/c-payne.webp" width="180" height="180" alt="Payne" loading="lazy"></label><label><input type="radio" name="p" value="payneb"><img src="img/c-payneb.webp" width="180" height="180" alt="Winston Payne de joven" loading="lazy"></label><label><input type="radio" name="p" value="grossberg"><img src="img/c-grossberg.webp" width="180" height="180" alt="Grossberg" loading="lazy"></label><label><input type="radio" name="p" value="will"><img src="img/c-will.webp" width="180" height="180" alt="Will Powers" loading="lazy"></label><label><input type="radio" name="p" value="cody"><img src="img/c-cody.webp" width="180" height="180" alt="Cody" loading="lazy"></label><label><input type="radio" name="p" value="penny"><img src="img/c-penny.webp" width="180" height="180" alt="Penny" loading="lazy"></label><label><input type="radio" name="p" value="sal"><img src="img/c-sal.webp" width="180" height="180" alt="Sal" loading="lazy"></label><label><input type="radio" name="p" value="white"><img src="img/c-white.webp" width="180" height="180" alt="Redd White" loading="lazy"></label><label><input type="radio" name="p" value="angel"><img src="img/c-angel.webp" width="180" height="180" alt="Angel" loading="lazy"></label><label><input type="radio" name="p" value="jake"><img src="img/c-jake.webp" width="180" height="180" alt="Neil Marshall" loading="lazy"></label><label><input type="radio" name="p" value="marshall"><img src="img/c-marshall.webp" width="180" height="180" alt="Jake Marshall" loading="lazy"></label><label><input type="radio" name="p" value="lana"><img src="img/c-lana.webp" width="180" height="180" alt="Lana" loading="lazy"></label><label><input type="radio" name="p" value="gant"><img src="img/c-gant.webp" width="180" height="180" alt="Gant" loading="lazy"></label><label><input type="radio" name="p" value="meekins"><img src="img/c-meekins.webp" width="180" height="180" alt="Meekins" loading="lazy"></label><label><input type="radio" name="p" value="regina"><img src="img/c-regina.webp" width="180" height="180" alt="Regina" loading="lazy"></label><label><input type="radio" name="p" value="max"><img src="img/c-max.webp" width="180" height="180" alt="Max" loading="lazy"></label><label><input type="radio" name="p" value="moe"><img src="img/c-moe.webp" width="180" height="180" alt="Moe" loading="lazy"></label><label><input type="radio" name="p" value="money"><img src="img/c-money.webp" width="180" height="180" alt="Money" loading="lazy"></label><label><input type="radio" name="p" value="adrian"><img src="img/c-adrian.webp" width="180" height="180" alt="Adrian" loading="lazy"></label><label><input type="radio" name="p" value="adrianb"><img src="img/c-adrianb.webp" width="180" height="180" alt="Adrian Andrews" loading="lazy"></label><label><input type="radio" name="p" value="desiree"><img src="img/c-desiree.webp" width="180" height="180" alt="Desiree" loading="lazy"></label><label><input type="radio" name="p" value="mask"><img src="img/c-mask.webp" width="180" height="180" alt="Mask☆DeMasque" loading="lazy"></label><label><input type="radio" name="p" value="atmey"><img src="img/c-atmey.webp" width="180" height="180" alt="Atmey" loading="lazy"></label><label><input type="radio" name="p" value="tigre"><img src="img/c-tigre.webp" width="180" height="180" alt="Tigre" loading="lazy"></label><label><input type="radio" name="p" value="armstrong"><img src="img/c-armstrong.webp" width="180" height="180" alt="Armstrong" loading="lazy"></label><label><input type="radio" name="p" value="bikini"><img src="img/c-bikini.webp" width="180" height="180" alt="Bikini" loading="lazy"></label><label><input type="radio" name="p" value="april"><img src="img/c-april.webp" width="180" height="180" alt="April May" loading="lazy"></label><label><input type="radio" name="p" value="bellboy"><img src="img/c-bellboy.webp" width="180" height="180" alt="Botones" loading="lazy"></label><label><input type="radio" name="p" value="cindy"><img src="img/c-cindy.webp" width="180" height="180" alt="Cindy Stone" loading="lazy"></label><label><input type="radio" name="p" value="sahwit"><img src="img/c-sahwit.webp" width="180" height="180" alt="Frank Sahwit" loading="lazy"></label><label><input type="radio" name="p" value="misty"><img src="img/c-misty.webp" width="180" height="180" alt="Misty Fey" loading="lazy"></label><label><input type="radio" name="p" value="vasquez"><img src="img/c-vasquez.webp" width="180" height="180" alt="Dee Vasquez" loading="lazy"></label><label><input type="radio" name="p" value="hammer"><img src="img/c-hammer.webp" width="180" height="180" alt="Jack Hammer" loading="lazy"></label><label><input type="radio" name="p" value="hammond"><img src="img/c-hammond.webp" width="180" height="180" alt="Robert Hammond" loading="lazy"></label><label><input type="radio" name="p" value="yogi"><img src="img/c-yogi.webp" width="180" height="180" alt="Yanni Yogi" loading="lazy"></label><label><input type="radio" name="p" value="caretaker"><img src="img/c-caretaker.webp" width="180" height="180" alt="Yanni Yogi" loading="lazy"></label><label><input type="radio" name="p" value="badger"><img src="img/c-badger.webp" width="180" height="180" alt="Blue Badger" loading="lazy"></label><label><input type="radio" name="p" value="goodman"><img src="img/c-goodman.webp" width="180" height="180" alt="Bruce Goodman" loading="lazy"></label><label><input type="radio" name="p" value="darke"><img src="img/c-darke.webp" width="180" height="180" alt="Joe Darke" loading="lazy"></label><label><input type="radio" name="p" value="wellington"><img src="img/c-wellington.webp" width="180" height="180" alt="Richard Wellington" loading="lazy"></label><label><input type="radio" name="p" value="prince"><img src="img/c-prince.webp" width="180" height="180" alt="Dustin Prince" loading="lazy"></label><label><input type="radio" name="p" value="grey"><img src="img/c-grey.webp" width="180" height="180" alt="Turner Grey" loading="lazy"></label><label><input type="radio" name="p" value="morgan"><img src="img/c-morgan.webp" width="180" height="180" alt="Morgan Fey" loading="lazy"></label><label><input type="radio" name="p" value="mimi"><img src="img/c-mimi.webp" width="180" height="180" alt="Mimi Miney" loading="lazy"></label><label><input type="radio" name="p" value="ini"><img src="img/c-ini.webp" width="180" height="180" alt="Ini Miney" loading="lazy"></label><label><input type="radio" name="p" value="hood"><img src="img/c-hood.webp" width="180" height="180" alt="Personaje" loading="lazy"></label><label><input type="radio" name="p" value="hotti"><img src="img/c-hotti.webp" width="180" height="180" alt="Hotti" loading="lazy"></label><label><input type="radio" name="p" value="trilo"><img src="img/c-trilo.webp" width="180" height="180" alt="Trilo" loading="lazy"></label><label><input type="radio" name="p" value="leon"><img src="img/c-leon.webp" width="180" height="180" alt="Leon" loading="lazy"></label><label><input type="radio" name="p" value="regent"><img src="img/c-regent.webp" width="180" height="180" alt="Regent" loading="lazy"></label><label><input type="radio" name="p" value="ben"><img src="img/c-ben.webp" width="180" height="180" alt="Ben" loading="lazy"></label><label><input type="radio" name="p" value="acro"><img src="img/c-acro.webp" width="180" height="180" alt="Acro" loading="lazy"></label><label><input type="radio" name="p" value="berry"><img src="img/c-berry.webp" width="180" height="180" alt="Russell Berry" loading="lazy"></label><label><input type="radio" name="p" value="bat"><img src="img/c-bat.webp" width="180" height="180" alt="Bat" loading="lazy"></label><label><input type="radio" name="p" value="juan"><img src="img/c-juan.webp" width="180" height="180" alt="Juan Corrida" loading="lazy"></label><label><input type="radio" name="p" value="engarde"><img src="img/c-engarde.webp" width="180" height="180" alt="Matt Engarde" loading="lazy"></label><label><input type="radio" name="p" value="celeste"><img src="img/c-celeste.webp" width="180" height="180" alt="Celeste Inpax" loading="lazy"></label><label><input type="radio" name="p" value="killer"><img src="img/c-killer.webp" width="180" height="180" alt="Shelly de Killer" loading="lazy"></label><label><input type="radio" name="p" value="killerb"><img src="img/c-killerb.webp" width="180" height="180" alt="Shelly de Killer" loading="lazy"></label><label><input type="radio" name="p" value="shoe"><img src="img/c-shoe.webp" width="180" height="180" alt="Shoe" loading="lazy"></label><label><input type="radio" name="p" value="dahlia"><img src="img/c-dahlia.webp" width="180" height="180" alt="Dahlia Hawthorne" loading="lazy"></label><label><input type="radio" name="p" value="swallow"><img src="img/c-swallow.webp" width="180" height="180" alt="Doug Swallow" loading="lazy"></label><label><input type="radio" name="p" value="ron"><img src="img/c-ron.webp" width="180" height="180" alt="Ron DeLite" loading="lazy"></label><label><input type="radio" name="p" value="bullard"><img src="img/c-bullard.webp" width="180" height="180" alt="Kane Bullard" loading="lazy"></label><label><input type="radio" name="p" value="viola"><img src="img/c-viola.webp" width="180" height="180" alt="Viola Cadaverini" loading="lazy"></label><label><input type="radio" name="p" value="glen"><img src="img/c-glen.webp" width="180" height="180" alt="Personaje" loading="lazy"></label><label><input type="radio" name="p" value="glenb"><img src="img/c-glenb.webp" width="180" height="180" alt="Personaje" loading="lazy"></label><label><input type="radio" name="p" value="kudo"><img src="img/c-kudo.webp" width="180" height="180" alt="Victor Kudo" loading="lazy"></label><label><input type="radio" name="p" value="basil"><img src="img/c-basil.webp" width="180" height="180" alt="Lisa Basil" loading="lazy"></label><label><input type="radio" name="p" value="bruto"><img src="img/c-bruto.webp" width="180" height="180" alt="Bruto Cadaverini" loading="lazy"></label><label><input type="radio" name="p" value="fawles"><img src="img/c-fawles.webp" width="180" height="180" alt="Terry Fawles" loading="lazy"></label><label><input type="radio" name="p" value="fawlesb"><img src="img/c-fawlesb.webp" width="180" height="180" alt="Terry Fawles" loading="lazy"></label><label><input type="radio" name="p" value="valerie"><img src="img/c-valerie.webp" width="180" height="180" alt="Valerie Hawthorne" loading="lazy"></label><label><input type="radio" name="p" value="diego"><img src="img/c-diego.webp" width="180" height="180" alt="Diego Armando" loading="lazy"></label><label><input type="radio" name="p" value="sombra"><img src="img/c-sombra.webp" width="180" height="180" alt="Personaje" loading="lazy"></label><label><input type="radio" name="p" value="perfil"><img src="img/c-perfil.webp" width="180" height="180" alt="Personaje" loading="lazy"></label><label><input type="radio" name="p" value="elise"><img src="img/c-elise.webp" width="180" height="180" alt="Elise Deauxnim" loading="lazy"></label><label><input type="radio" name="p" value="iris"><img src="img/c-iris.webp" width="180" height="180" alt="Iris" loading="lazy"></label><label><input type="radio" name="p" value="irisb"><img src="img/c-irisb.webp" width="180" height="180" alt="Iris" loading="lazy"></label></div></fieldset><label for="texto">Comentario</label><textarea id="texto" name="t" maxlength="400" rows="3" required></textarea>
-      <div class="pie"><button class="boton">Comentar</button><span id="quedan">400</span></div>
-      <p class="resp" id="rcom" role="status"></p>
-    </form></div>
-  </div>
-  <div class="hilo">
-    <ol id="mensajes" aria-live="polite"></ol>
-    <p id="vacio">Todavía no hay comentarios.</p>
-    <button id="mas" class="plano" hidden>Ver anteriores</button>
-  </div>
-</div></section>
+    <main>
+      <section id="comentarios" class="oscuro">
+        <div class="fondo"><div style="background-image: url(img/f-testigo.webp)"></div></div>
+        <div class="ancho dos">
+          <div class="lado">
+            <div class="t"><h2>Comentarios</h2></div>
+            <div class="hoja">
+              <p id="modo" class="aviso" hidden></p>
+              <form id="fcom">
+                <label for="nombre">Nombre</label>
+                <input id="nombre" name="n" maxlength="24" autocomplete="nickname" required>
+                <fieldset class="caras">
+                  <legend>Icono</legend>
+                  <div class="rejilla">
+                    <label><input type="radio" name="p" value="phoenix"><img src="img/iconos/phoenix.webp" width="180" height="180" alt="Phoenix" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="feenie"><img src="img/iconos/feenie.webp" width="180" height="180" alt="Phoenix de joven" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="maya" checked><img src="img/iconos/maya.webp" width="180" height="180" alt="Maya" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="edgeworth"><img src="img/iconos/edgeworth.webp" width="180" height="180" alt="Edgeworth" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="edgeworthb"><img src="img/iconos/edgeworthb.webp" width="180" height="180" alt="Miles Edgeworth" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="pearl"><img src="img/iconos/pearl.webp" width="180" height="180" alt="Pearl" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="franziska"><img src="img/iconos/franziska.webp" width="180" height="180" alt="Franziska" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="godot"><img src="img/iconos/godot.webp" width="180" height="180" alt="Godot" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="gumshoe"><img src="img/iconos/gumshoe.webp" width="180" height="180" alt="Gumshoe" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="gumshoeb"><img src="img/iconos/gumshoeb.webp" width="180" height="180" alt="Dick Gumshoe" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="mia"><img src="img/iconos/mia.webp" width="180" height="180" alt="Mia" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="larry"><img src="img/iconos/larry.webp" width="180" height="180" alt="Larry" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="larryb"><img src="img/iconos/larryb.webp" width="180" height="180" alt="Larry Butz" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="karma"><img src="img/iconos/karma.webp" width="180" height="180" alt="Karma" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="ema"><img src="img/iconos/ema.webp" width="180" height="180" alt="Ema" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="missile"><img src="img/iconos/missile.webp" width="180" height="180" alt="Missile" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="missileb"><img src="img/iconos/missileb.webp" width="180" height="180" alt="Missile enfadado" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="polly"><img src="img/iconos/polly.webp" width="180" height="180" alt="Polly" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="maggey"><img src="img/iconos/maggey.webp" width="180" height="180" alt="Maggey" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="maggeyb"><img src="img/iconos/maggeyb.webp" width="180" height="180" alt="Maggey Byrde" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="oldbag"><img src="img/iconos/oldbag.webp" width="180" height="180" alt="Oldbag" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="lotta"><img src="img/iconos/lotta.webp" width="180" height="180" alt="Lotta" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="payne"><img src="img/iconos/payne.webp" width="180" height="180" alt="Payne" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="payneb"><img src="img/iconos/payneb.webp" width="180" height="180" alt="Winston Payne de joven" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="grossberg"><img src="img/iconos/grossberg.webp" width="180" height="180" alt="Grossberg" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="will"><img src="img/iconos/will.webp" width="180" height="180" alt="Will Powers" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="cody"><img src="img/iconos/cody.webp" width="180" height="180" alt="Cody" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="penny"><img src="img/iconos/penny.webp" width="180" height="180" alt="Penny" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="sal"><img src="img/iconos/sal.webp" width="180" height="180" alt="Sal" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="white"><img src="img/iconos/white.webp" width="180" height="180" alt="Redd White" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="angel"><img src="img/iconos/angel.webp" width="180" height="180" alt="Angel" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="jake"><img src="img/iconos/jake.webp" width="180" height="180" alt="Neil Marshall" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="marshall"><img src="img/iconos/marshall.webp" width="180" height="180" alt="Jake Marshall" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="lana"><img src="img/iconos/lana.webp" width="180" height="180" alt="Lana" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="gant"><img src="img/iconos/gant.webp" width="180" height="180" alt="Gant" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="meekins"><img src="img/iconos/meekins.webp" width="180" height="180" alt="Meekins" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="regina"><img src="img/iconos/regina.webp" width="180" height="180" alt="Regina" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="max"><img src="img/iconos/max.webp" width="180" height="180" alt="Max" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="moe"><img src="img/iconos/moe.webp" width="180" height="180" alt="Moe" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="money"><img src="img/iconos/money.webp" width="180" height="180" alt="Money" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="adrian"><img src="img/iconos/adrian.webp" width="180" height="180" alt="Adrian" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="adrianb"><img src="img/iconos/adrianb.webp" width="180" height="180" alt="Adrian Andrews" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="desiree"><img src="img/iconos/desiree.webp" width="180" height="180" alt="Desiree" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="mask"><img src="img/iconos/mask.webp" width="180" height="180" alt="Mask☆DeMasque" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="atmey"><img src="img/iconos/atmey.webp" width="180" height="180" alt="Atmey" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="tigre"><img src="img/iconos/tigre.webp" width="180" height="180" alt="Tigre" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="armstrong"><img src="img/iconos/armstrong.webp" width="180" height="180" alt="Armstrong" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="bikini"><img src="img/iconos/bikini.webp" width="180" height="180" alt="Bikini" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="april"><img src="img/iconos/april.webp" width="180" height="180" alt="April May" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="bellboy"><img src="img/iconos/bellboy.webp" width="180" height="180" alt="Botones" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="cindy"><img src="img/iconos/cindy.webp" width="180" height="180" alt="Cindy Stone" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="sahwit"><img src="img/iconos/sahwit.webp" width="180" height="180" alt="Frank Sahwit" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="misty"><img src="img/iconos/misty.webp" width="180" height="180" alt="Misty Fey" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="vasquez"><img src="img/iconos/vasquez.webp" width="180" height="180" alt="Dee Vasquez" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="hammer"><img src="img/iconos/hammer.webp" width="180" height="180" alt="Jack Hammer" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="hammond"><img src="img/iconos/hammond.webp" width="180" height="180" alt="Robert Hammond" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="yogi"><img src="img/iconos/yogi.webp" width="180" height="180" alt="Yanni Yogi" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="caretaker"><img src="img/iconos/caretaker.webp" width="180" height="180" alt="Yanni Yogi" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="badger"><img src="img/iconos/badger.webp" width="180" height="180" alt="Blue Badger" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="goodman"><img src="img/iconos/goodman.webp" width="180" height="180" alt="Bruce Goodman" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="darke"><img src="img/iconos/darke.webp" width="180" height="180" alt="Joe Darke" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="wellington"><img src="img/iconos/wellington.webp" width="180" height="180" alt="Richard Wellington" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="prince"><img src="img/iconos/prince.webp" width="180" height="180" alt="Dustin Prince" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="grey"><img src="img/iconos/grey.webp" width="180" height="180" alt="Turner Grey" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="morgan"><img src="img/iconos/morgan.webp" width="180" height="180" alt="Morgan Fey" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="mimi"><img src="img/iconos/mimi.webp" width="180" height="180" alt="Mimi Miney" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="ini"><img src="img/iconos/ini.webp" width="180" height="180" alt="Ini Miney" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="hood"><img src="img/iconos/hood.webp" width="180" height="180" alt="Personaje" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="hotti"><img src="img/iconos/hotti.webp" width="180" height="180" alt="Hotti" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="trilo"><img src="img/iconos/trilo.webp" width="180" height="180" alt="Trilo" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="leon"><img src="img/iconos/leon.webp" width="180" height="180" alt="Leon" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="regent"><img src="img/iconos/regent.webp" width="180" height="180" alt="Regent" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="ben"><img src="img/iconos/ben.webp" width="180" height="180" alt="Ben" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="acro"><img src="img/iconos/acro.webp" width="180" height="180" alt="Acro" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="berry"><img src="img/iconos/berry.webp" width="180" height="180" alt="Russell Berry" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="bat"><img src="img/iconos/bat.webp" width="180" height="180" alt="Bat" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="juan"><img src="img/iconos/juan.webp" width="180" height="180" alt="Juan Corrida" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="engarde"><img src="img/iconos/engarde.webp" width="180" height="180" alt="Matt Engarde" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="celeste"><img src="img/iconos/celeste.webp" width="180" height="180" alt="Celeste Inpax" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="killer"><img src="img/iconos/killer.webp" width="180" height="180" alt="Shelly de Killer" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="killerb"><img src="img/iconos/killerb.webp" width="180" height="180" alt="Shelly de Killer" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="shoe"><img src="img/iconos/shoe.webp" width="180" height="180" alt="Shoe" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="dahlia"><img src="img/iconos/dahlia.webp" width="180" height="180" alt="Dahlia Hawthorne" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="swallow"><img src="img/iconos/swallow.webp" width="180" height="180" alt="Doug Swallow" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="ron"><img src="img/iconos/ron.webp" width="180" height="180" alt="Ron DeLite" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="bullard"><img src="img/iconos/bullard.webp" width="180" height="180" alt="Kane Bullard" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="viola"><img src="img/iconos/viola.webp" width="180" height="180" alt="Viola Cadaverini" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="glen"><img src="img/iconos/glen.webp" width="180" height="180" alt="Personaje" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="glenb"><img src="img/iconos/glenb.webp" width="180" height="180" alt="Personaje" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="kudo"><img src="img/iconos/kudo.webp" width="180" height="180" alt="Victor Kudo" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="basil"><img src="img/iconos/basil.webp" width="180" height="180" alt="Lisa Basil" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="bruto"><img src="img/iconos/bruto.webp" width="180" height="180" alt="Bruto Cadaverini" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="fawles"><img src="img/iconos/fawles.webp" width="180" height="180" alt="Terry Fawles" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="fawlesb"><img src="img/iconos/fawlesb.webp" width="180" height="180" alt="Terry Fawles" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="valerie"><img src="img/iconos/valerie.webp" width="180" height="180" alt="Valerie Hawthorne" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="diego"><img src="img/iconos/diego.webp" width="180" height="180" alt="Diego Armando" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="sombra"><img src="img/iconos/sombra.webp" width="180" height="180" alt="Personaje" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="perfil"><img src="img/iconos/perfil.webp" width="180" height="180" alt="Personaje" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="elise"><img src="img/iconos/elise.webp" width="180" height="180" alt="Elise Deauxnim" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="iris"><img src="img/iconos/iris.webp" width="180" height="180" alt="Iris" loading="lazy"></label>
+                    <label><input type="radio" name="p" value="irisb"><img src="img/iconos/irisb.webp" width="180" height="180" alt="Iris" loading="lazy"></label>
+                  </div>
+                </fieldset>
+                <label for="texto">Comentario</label>
+                <textarea id="texto" name="t" maxlength="400" rows="3" required></textarea>
+                <div class="pie">
+                  <button class="boton">Comentar</button>
+                  <span id="quedan">400</span>
+                </div>
+                <p class="resp" id="rcom" role="status"></p>
+              </form>
+            </div>
+          </div>
+          <div class="hilo">
+            <ol id="mensajes" aria-live="polite"></ol>
+            <p id="vacio">Todavía no hay comentarios.</p>
+            <button id="mas" class="plano" hidden>Ver anteriores</button>
+          </div>
+        </div>
+      </section>
 
-<section id="versiones" class="oscuro con izq"><div class="fondo"><div style="background-image:url(img/f-lobby.webp)"><div class="zona"><img class="pj mia" src="img/e-mia.webp" alt="Mia Fey"></div></div></div><div class="ancho">
-  <div class="t"><h2>Dos versiones en el mismo juego</h2></div><div class="hoja">
-  <div class="par">
-    <figure><img src="img/espana.webp" width="800" height="480" alt="La entrada del circo con el rótulo Gran Circo Berry" loading="lazy"><figcaption><strong>Español de España</strong>El texto y las voces de la edición de Nintendo DS.</figcaption></figure>
-    <figure><img src="img/latino.webp" width="800" height="480" alt="La misma entrada con el rótulo Circo Loso" loading="lazy"><figcaption><strong>Español latino</strong>El texto y las voces de la edición actual, la de Steam.</figcaption></figure>
-  </div>
-  <p>El juego arranca en Latino. Con el botón «España» o «Latino» del menú de título cambian los textos, los gráficos y las voces.</p>
-</div></div></section>
+      <section id="versiones" class="oscuro con izq">
+        <div class="fondo">
+          <div style="background-image: url(img/f-lobby.webp)">
+            <div class="zona"><img class="pj mia" src="img/e-mia.webp" alt="Mia Fey"></div>
+          </div>
+        </div>
+        <div class="ancho">
+          <div class="t"><h2>Dos versiones en el mismo juego</h2></div>
+          <div class="hoja">
+            <div class="par">
+              <figure>
+                <img src="img/espana.webp" width="800" height="480" alt="La entrada del circo con el rótulo Gran Circo Berry" loading="lazy">
+                <figcaption>
+                  <strong>Español de España</strong>
+                  El texto y las voces de la edición de Nintendo DS.
+                </figcaption>
+              </figure>
+              <figure>
+                <img src="img/latino.webp" width="800" height="480" alt="La misma entrada con el rótulo Circo Loso" loading="lazy">
+                <figcaption>
+                  <strong>Español latino</strong>
+                  El texto y las voces de la edición actual, la de Steam.
+                </figcaption>
+              </figure>
+            </div>
+            <p>
+              El juego arranca en Latino. Con el botón «España» o «Latino» del menú de título cambian los textos, los
+              gráficos y las voces.
+            </p>
+          </div>
+        </div>
+      </section>
 
-<section id="descarga" class="claro con der"><div class="fondo"><div style="background-image:url(img/f-despacho.webp)"><div class="zona"><img class="pj maya" src="img/e-maya.webp" alt="Maya Fey"></div></div></div><div class="ancho">
-  <div class="t"><h2>Descarga</h2></div><div class="hoja">
-  <p id="estado">La descarga se abrirá aquí el día de la salida.</p>
-  <div id="botones" class="botones" hidden></div>
-  <div class="previo">
-    <h3>Antes de empezar</h3>
-    <ul>
-      <li>Necesitas tu propia copia del juego, <strong>americana o europea</strong>, y una consola con Luma3DS y FBI. La descarga no incluye el juego.</li>
-      <li>Elige <strong>una</strong> de las dos formas. La traducción es la misma.</li>
-    </ul>
-  </div>
-  <div class="guia">
-    <input type="radio" name="via" id="vpc" checked><label for="vpc">Con un PC</label>
-    <input type="radio" name="via" id="vco"><label for="vco">Solo con la consola</label>
-    <article class="pc">
-      <img class="prueba" src="img/p-papeles.webp" alt=""><h3>Con un PC</h3>
-      <p>Para quien tiene el juego en un archivo .CIA o .3DS, descifrado y sin modificar.</p>
-      <ol>
-        <li>Descarga el parcheador para Windows o Linux y el Actualizador.</li>
-        <li>Abre el parcheador, pulsa «Elegir archivo» y busca tu juego.</li>
-        <li>Elige dónde guardar el juego en español. Tu archivo original no se modifica.</li>
-        <li>Copia a la tarjeta SD el .CIA nuevo y «Actualizador.cia».</li>
-        <li>Si ya tienes una partida en la consola, guarda una copia con Checkpoint o JKSM: instalar encima la borra.</li>
-        <li>En la consola, abre FBI, entra en «SD», elige cada archivo y pulsa «Install CIA».</li>
-        <li>Si guardaste una copia de tu partida, restáurala con el mismo programa.</li>
-      </ol>
-      <p>Instalarlo sustituye al juego original de la misma región. Para jugar en el PC, abre el .3DS nuevo con Azahar.</p>
-    </article>
-    <article class="co">
-      <img class="prueba" src="img/p-movil.webp" alt=""><h3>Solo con la consola</h3>
-      <p>Para quien ya tiene el juego original instalado en la 3DS. No hace falta ningún archivo del juego.</p>
-      <ol>
-        <li>Enciende la consola con SELECT pulsado, activa «Enable game patching» y pulsa START para guardar.</li>
-        <li>Abre FBI, entra en «Remote Install», luego en «Scan QR Code», y escanea el código de abajo: se instala el Actualizador.</li>
-        <li>Abre el Actualizador y pulsa «Instalar la traducción».</li>
-        <li>Cuando termine, abre el juego como siempre.</li>
-      </ol>
-      <figure class="qr" id="qr2" hidden><img src="img/qr.svg" width="150" height="150" alt="Código QR para instalar el Actualizador en la 3DS"><figcaption>Actualizador para la 3DS</figcaption></figure>
-      <p>Ni tu juego ni tu partida se modifican. «Quitar la traducción» lo deja como estaba.</p>
-    </article>
-  </div>
-  <div class="ayuda">
-    <div>
-      <h3>Después de instalar</h3>
-      <ul>
-        <li><strong>Idioma:</strong> el juego empieza en Latino. Se cambia con el botón «España» o «Latino» del menú de título.</li>
-        <li><strong>Correcciones:</strong> abre el Actualizador con wifi y pulsa «Buscar correcciones». Descarga solo lo que cambia y sirve para las dos formas de instalar.</li>
-      </ul>
-    </div>
-    <div>
-      <h3>Dudas</h3>
-      <details><summary>Ya tenía una partida en inglés</summary><p>Antes de cargarla, abre el Actualizador y pulsa «Pasar partida en inglés». Elige España, Latino o los dos y sigues donde la dejaste.</p></details>
-      <details><summary>El parcheador dice que mi copia está cifrada</summary><p>En la consola, con GodMode9: pulsa A sobre el archivo, entra en «CIA image options» o «NCSD image options», elige «Decrypt file» y usa el archivo que aparece en <code>0:/gm9/out</code>.</p></details>
-      <details><summary>Windows muestra un aviso azul</summary><p>Sale porque el programa no está firmado. Pulsa «Más información» y «Ejecutar de todas formas».</p></details>
-      <details><summary>El parcheador no se abre en Linux</summary><p>Dale permiso de ejecución en las propiedades del archivo.</p></details>
-      <details><summary>El juego sigue en inglés</summary><p>Si instalaste con el Actualizador, comprueba que «Enable game patching» está activado: se ve al encender con SELECT pulsado.</p></details>
-      <details><summary>Qué frases reconoce el micrófono</summary><p>España: «¡Protesto!», «¡Un momento!» y «¡Toma ya!».<br>Latino: «¡Objeción!», «¡Un momento!» y «¡Toma eso!».</p></details>
-    </div>
-  </div>
-  <div id="novedades" hidden><h3>Cambios</h3><div id="lista"></div></div>
-</div></div></section>
+      <section id="descarga" class="claro con der">
+        <div class="fondo">
+          <div style="background-image: url(img/f-despacho.webp)">
+            <div class="zona"><img class="pj maya" src="img/e-maya.webp" alt="Maya Fey"></div>
+          </div>
+        </div>
+        <div class="ancho">
+          <div class="t"><h2>Descarga</h2></div>
+          <div class="hoja">
+            <p id="estado">La descarga se abrirá aquí el día de la salida.</p>
+            <div id="botones" class="botones" hidden></div>
+            <div class="previo">
+              <h3>Antes de empezar</h3>
+              <ul>
+                <li>Necesitas tu propia copia del juego, <strong>americana o europea</strong>, y una consola con Luma3DS y FBI. La descarga no incluye el juego.</li>
+                <li>Elige <strong>una</strong> de las dos formas. La traducción es la misma.</li>
+              </ul>
+            </div>
+            <div class="guia">
+              <input type="radio" name="via" id="vpc" checked>
+              <label for="vpc">Con un PC</label>
+              <input type="radio" name="via" id="vco">
+              <label for="vco">Solo con la consola</label>
+              <article class="pc">
+                <img class="prueba" src="img/p-papeles.webp" alt="">
+                <h3>Con un PC</h3>
+                <p>Para quien tiene el juego en un archivo .CIA o .3DS, descifrado y sin modificar.</p>
+                <ol>
+                  <li>Descarga el parcheador para Windows o Linux y el Actualizador.</li>
+                  <li>Abre el parcheador, pulsa «Elegir archivo» y busca tu juego.</li>
+                  <li>Elige dónde guardar el juego en español. Tu archivo original no se modifica.</li>
+                  <li>Copia a la tarjeta SD el .CIA nuevo y «Actualizador.cia».</li>
+                  <li>
+                    Si ya tienes una partida en la consola, guarda una copia con Checkpoint o JKSM: instalar encima la
+                    borra.
+                  </li>
+                  <li>En la consola, abre FBI, entra en «SD», elige cada archivo y pulsa «Install CIA».</li>
+                  <li>Si guardaste una copia de tu partida, restáurala con el mismo programa.</li>
+                </ol>
+                <p>
+                  Instalarlo sustituye al juego original de la misma región. Para jugar en el PC, abre el .3DS nuevo con
+                  Azahar.
+                </p>
+              </article>
+              <article class="co">
+                <img class="prueba" src="img/p-movil.webp" alt="">
+                <h3>Solo con la consola</h3>
+                <p>
+                  Para quien ya tiene el juego original instalado en la 3DS. No hace falta ningún archivo del juego.
+                </p>
+                <ol>
+                  <li>
+                    Enciende la consola con SELECT pulsado, activa «Enable game patching» y pulsa START para guardar.
+                  </li>
+                  <li>
+                    Abre FBI, entra en «Remote Install», luego en «Scan QR Code», y escanea el código de abajo: se
+                    instala el Actualizador.
+                  </li>
+                  <li>
+                    Abre el Actualizador (en el menú HOME se llama «Ace Attorney Parcheador») y pulsa «Instalar la
+                    traducción».
+                  </li>
+                  <li>Cuando termine, abre el juego como siempre.</li>
+                </ol>
+                <figure class="qr" id="qr2" hidden>
+                  <img src="img/qr.svg" width="150" height="150" alt="Código QR para instalar el Actualizador en la 3DS">
+                  <figcaption>Actualizador para la 3DS</figcaption>
+                </figure>
+                <p>Ni tu juego ni tu partida se modifican. «Quitar la traducción» lo deja como estaba.</p>
+              </article>
+            </div>
+            <div class="ayuda">
+              <div>
+                <h3>Después de instalar</h3>
+                <ul>
+                  <li><strong>Idioma:</strong> el juego empieza en Latino. Se cambia con el botón «España» o «Latino» del menú de título.</li>
+                  <li><strong>Correcciones:</strong> abre el Actualizador con wifi y pulsa «Buscar correcciones». Descarga solo lo que cambia y sirve para las dos formas de instalar.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>Dudas</h3>
+                <details>
+                  <summary>Ya tenía una partida en inglés</summary>
+                  <p>
+                    Antes de cargarla, abre el Actualizador y pulsa «Pasar partida en inglés». Elige España, Latino o
+                    los dos y sigues donde la dejaste.
+                  </p>
+                </details>
+                <details>
+                  <summary>El parcheador dice que mi copia está cifrada</summary>
+                  <p>En la consola, con GodMode9: pulsa A sobre el archivo, entra en «CIA image options» o «NCSD image options», elige «Decrypt file» y usa el archivo que aparece en <code>0:/gm9/out</code>.</p>
+                </details>
+                <details>
+                  <summary>Windows muestra un aviso azul</summary>
+                  <p>Sale porque el programa no está firmado. Pulsa «Más información» y «Ejecutar de todas formas».</p>
+                </details>
+                <details>
+                  <summary>El parcheador no se abre en Linux</summary>
+                  <p>Dale permiso de ejecución en las propiedades del archivo.</p>
+                </details>
+                <details>
+                  <summary>El juego sigue en inglés</summary>
+                  <p>
+                    Si instalaste con el Actualizador, comprueba que «Enable game patching» está activado: se ve al
+                    encender con SELECT pulsado.
+                  </p>
+                </details>
+                <details>
+                  <summary>Qué frases reconoce el micrófono</summary>
+                  <p>
+                    España: «¡Protesto!», «¡Un momento!» y «¡Toma ya!».
+                    <br>
+                    Latino: «¡Objeción!», «¡Un momento!» y «¡Toma eso!».
+                  </p>
+                </details>
+              </div>
+            </div>
+            <div id="novedades" hidden>
+              <h3>Cambios</h3>
+              <div id="lista"></div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-<section id="errores" class="claro con der"><div class="fondo"><div style="background-image:url(img/f-policia.webp)"><div class="zona"><img class="pj gum" src="img/e-gumshoe.webp" alt="Dick Gumshoe"></div></div></div><div class="ancho">
-  
-    <div class="t"><h2>Reportar un error</h2></div><div class="hoja">
-    <p>Lo que escribas aquí no se publica en la página.</p>
-  <form id="ferr">
-    <div class="campos">
-      <div><label for="eid">Idioma</label><select id="eid" name="idioma"><option>España</option><option>Latino</option><option>Los dos</option></select></div>
-      <div><label for="eju">Juego</label><select id="eju" name="juego"><option>Juego 1</option><option>Juego 2</option><option>Juego 3</option><option>Menús</option><option>Parcheador</option><option>Actualizador</option></select></div>
-      <div><label for="eep">Episodio</label><select id="eep" name="episodio"><option>No aplica</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></div>
-      <div><label for="ed">Dónde juegas</label><select id="ed" name="consola"><option>3DS o 2DS</option><option>New 3DS o New 2DS</option><option>Emulador</option></select></div>
-      <div><label for="etipo">Tipo</label><select id="etipo" name="tipo"><option>Texto</option><option>Imagen</option><option>Sonido o voz</option><option>Se cierra o se queda parado</option><option>Partida guardada</option><option>Instalación</option><option>Otro</option></select></div>
-      <div><label for="ev">Versión</label><input id="ev" name="version" maxlength="12"></div>
-    </div>
-    <label for="edes">Qué pasa y en qué momento</label><textarea id="edes" name="detalle" rows="5" maxlength="1500" required></textarea>
-    <label for="econ">Contacto, si quieres respuesta (opcional)</label><input id="econ" name="contacto" maxlength="80">
-    <div class="pie"><button class="boton">Enviar reporte</button></div>
-    <p class="resp" id="rerr" role="status"></p>
-  </form>
-</div></div></section>
-</main>
+      <section id="errores" class="claro con der">
+        <div class="fondo">
+          <div style="background-image: url(img/f-policia.webp)">
+            <div class="zona"><img class="pj gum" src="img/e-gumshoe.webp" alt="Dick Gumshoe"></div>
+          </div>
+        </div>
+        <div class="ancho">
+          <div class="t"><h2>Reportar un error</h2></div>
+          <div class="hoja">
+            <p>Lo que escribas aquí no se publica en la página.</p>
+            <form id="ferr">
+              <div class="campos">
+                <div>
+                  <label for="eid">Idioma</label>
+                  <select id="eid" name="idioma">
+                    <option>España</option>
+                    <option>Latino</option>
+                    <option>Los dos</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="eju">Juego</label>
+                  <select id="eju" name="juego">
+                    <option>Juego 1</option>
+                    <option>Juego 2</option>
+                    <option>Juego 3</option>
+                    <option>Menús</option>
+                    <option>Parcheador</option>
+                    <option>Actualizador</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="eep">Episodio</label>
+                  <select id="eep" name="episodio">
+                    <option>No aplica</option>
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                    <option>4</option>
+                    <option>5</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="ed">Dónde juegas</label>
+                  <select id="ed" name="consola">
+                    <option>3DS o 2DS</option>
+                    <option>New 3DS o New 2DS</option>
+                    <option>Emulador</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="etipo">Tipo</label>
+                  <select id="etipo" name="tipo">
+                    <option>Texto</option>
+                    <option>Imagen</option>
+                    <option>Sonido o voz</option>
+                    <option>Se cierra o se queda parado</option>
+                    <option>Partida guardada</option>
+                    <option>Instalación</option>
+                    <option>Otro</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="ev">Versión</label>
+                  <input id="ev" name="version" maxlength="12">
+                </div>
+              </div>
+              <label for="edes">Qué pasa y en qué momento</label>
+              <textarea id="edes" name="detalle" rows="5" maxlength="1500" required></textarea>
+              <label for="econ">Contacto, si quieres respuesta (opcional)</label>
+              <input id="econ" name="contacto" maxlength="80">
+              <div class="pie"><button class="boton">Enviar reporte</button></div>
+              <p class="resp" id="rerr" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
 
-<footer><div class="ancho"><p>Proyecto de fans sin ánimo de lucro. No está afiliado a Capcom ni a Nintendo. Ace Attorney y sus personajes son de Capcom.</p></div></footer>
-<nav class="pulgar" aria-label="Accesos rápidos"><a href="#comentarios">Comentarios</a><a href="#descarga">Descarga</a><a href="#errores">Errores</a></nav>
-<noscript><p class="aviso">La cuenta atrás y los comentarios necesitan JavaScript.</p></noscript>
-<script src="config.js"></script>
-<script src="datos.js"></script>
-<script src="web.js"></script>
-</body>
+    <footer>
+      <div class="ancho">
+        <p>
+          Proyecto de fans sin ánimo de lucro. No está afiliado a Capcom ni a Nintendo. Ace Attorney y sus personajes
+          son de Capcom.
+        </p>
+      </div>
+    </footer>
+    <nav class="pulgar" aria-label="Accesos rápidos">
+      <a href="#comentarios">Comentarios</a>
+      <a href="#descarga">Descarga</a>
+      <a href="#errores">Errores</a>
+    </nav>
+    <noscript><p class="aviso">La cuenta atrás y los comentarios necesitan JavaScript.</p></noscript>
+    <script src="config.js"></script>
+    <script src="js/datos.js"></script>
+    <script src="js/web.js"></script>
+  </body>
 </html>
