@@ -1359,3 +1359,59 @@ main #comentarios {
     inset: 0;
   }
 }
+
+.titulo img {
+  display: block;
+  width: auto;
+  height: clamp(96px, 19svh, 170px);
+  margin: 0 auto 6px;
+  filter: drop-shadow(0 2px 8px #000a);
+}
+.titulo span {
+  display: block;
+  font-size: clamp(21px, 2.4vw, 31px);
+}
+.qrgrande {
+  background: var(--cuad);
+}
+.qrgrande .titulo {
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+.qrgrande .titulo img {
+  width: auto;
+  height: clamp(80px, 15svh, 120px);
+  margin: 0 auto 4px;
+}
+.qrgrande .titulo span {
+  font-size: 20px;
+}
+.qrgrande > img {
+  width: min(78vw, 100svh - 330px, 520px);
+  background: #fff;
+}
+/* pantallas bajas: logo más pequeño para que quepan los personajes */
+@media (max-height: 640px) and (max-aspect-ratio: 3/2) {
+  header .titulo img {
+    height: 64px;
+  }
+  header .titulo span {
+    font-size: 17px;
+  }
+}
+/* móvil tumbado: el QR al lado del logo */
+@media (max-height: 520px) and (min-aspect-ratio: 3/2) {
+  .qrgrande[open] {
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: center;
+    gap: 0 24px;
+  }
+  .qrgrande > img {
+    grid-row: 1 / 3;
+    grid-column: 1;
+    width: min(100svh - 92px, 48vw);
+    margin: 0;
+  }
+}
