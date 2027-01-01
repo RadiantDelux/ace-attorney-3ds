@@ -21,7 +21,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" href="img/icono.png">
     <link rel="preload" href="fuentes/c059-Bold.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/estilo.css?v=2">
   </head>
   <body>
     <header id="inicio">
@@ -76,7 +76,9 @@
         <div class="salida" id="salida" hidden>
           <a class="boton" id="irdescarga" href="#descarga">Descargar</a>
           <figure class="qr">
-            <img src="img/qr.svg" width="150" height="150" alt="Código QR para instalar el Actualizador en la 3DS">
+            <button class="ampliar" type="button" title="Ver en grande" aria-label="Ver el código QR en grande">
+              <img src="img/qr.svg?v=2" width="150" height="150" alt="Código QR para instalar el Actualizador en la 3DS">
+            </button>
             <figcaption>
               <strong>Parcheador y actualizador para 3DS</strong>
               En FBI: Remote Install &gt; Scan QR Code
@@ -319,7 +321,9 @@
                   <li>Cuando termine, abre el juego como siempre.</li>
                 </ol>
                 <figure class="qr" id="qr2" hidden>
-                  <img src="img/qr.svg" width="150" height="150" alt="Código QR para instalar el Actualizador en la 3DS">
+                  <button class="ampliar" type="button" title="Ver en grande" aria-label="Ver el código QR en grande">
+                    <img src="img/qr.svg?v=2" width="150" height="150" alt="Código QR para instalar el Actualizador en la 3DS">
+                  </button>
                   <figcaption>Actualizador para la 3DS</figcaption>
                 </figure>
                 <p>Ni tu juego ni tu partida se modifican. «Quitar la traducción» lo deja como estaba.</p>
@@ -479,8 +483,12 @@
       <a href="#errores">Errores</a>
     </nav>
     <noscript><p class="aviso">La cuenta atrás y los comentarios necesitan JavaScript.</p></noscript>
+    <dialog class="qrgrande" id="qrgrande" aria-label="Código QR en grande">
+      <img src="img/qr.svg?v=2" width="600" height="600" alt="Código QR para instalar el Actualizador en la 3DS">
+      <button class="boton" type="button">Cerrar</button>
+    </dialog>
     <script src="config.js"></script>
     <script src="js/datos.js"></script>
-    <script src="js/web.js"></script>
+    <script src="js/web.js?v=2"></script>
   </body>
 </html>

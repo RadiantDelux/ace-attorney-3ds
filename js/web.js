@@ -129,6 +129,17 @@ async function abreDescarga() {
   );
 }
 
+// Al tocar el QR se ve en grande; se cierra con el botón, con Escape o tocando fuera
+const qrGrande = $('qrgrande');
+if (qrGrande) {
+  document.querySelectorAll('.ampliar').forEach((boton) => {
+    boton.onclick = () => qrGrande.showModal();
+  });
+  qrGrande.onclick = (evento) => {
+    if (evento.target === qrGrande || evento.target.closest('button')) qrGrande.close();
+  };
+}
+
 function pintaNovedades() {
   if (!config.novedades.length) return;
   $('novedades').hidden = false;
