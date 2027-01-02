@@ -2,15 +2,15 @@
 window.CONFIG = {
   // Hora exacta de salida. El final «-05:00» es la zona horaria.
   salida: '2027-01-01T17:00:00-05:00',
-  version: '0.5',
+  version: '0.5.1',
 
   // Enlaces de descarga. Al llegar la hora, la web espera a que la versión esté publicada en GitHub y entonces los enseña.
   // Si cambia el enlace de «consola», hay que volver a hacer img/qr.svg con ese mismo enlace.
   descargas: {
     windows:
-      'https://github.com/RadiantDelux/ace-attorney-3ds-es/releases/download/v0.5/Parcheador-Windows.exe',
-    linux: 'https://github.com/RadiantDelux/ace-attorney-3ds-es/releases/download/v0.5/Parcheador-Linux',
-    consola: 'https://github.com/RadiantDelux/ace-attorney-3ds-es/releases/download/v0.5/Actualizador.cia', // el del QR
+      'https://github.com/RadiantDelux/ace-attorney-3ds-es/releases/download/v0.5.1/Parcheador-Windows.exe',
+    linux: 'https://github.com/RadiantDelux/ace-attorney-3ds-es/releases/download/v0.5.1/Parcheador-Linux',
+    consola: 'https://github.com/RadiantDelux/ace-attorney-3ds-es/releases/download/v0.5.1/Actualizador.cia', // el del QR
   },
 
   // Cambios de cada versión, la más nueva primero: { version: '0.5.1', fecha: '10 de enero', cambios: ['…'] }
